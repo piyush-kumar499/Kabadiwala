@@ -98,7 +98,7 @@ export function AnnouncementBanner() {
         >
           आपका ध्यान किधर है,
           <br />
-          <span className="text-brand-300">VIKASH कबाड़ीवाला</span> इधर है
+          <span className="text-brand-300">VIKAS कबाड़ीवाला</span> इधर है
         </h2>
 
         <p className="mx-auto mt-6 max-w-md text-sm leading-relaxed text-brand-200 sm:text-base">
